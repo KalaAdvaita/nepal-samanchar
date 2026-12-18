@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-navy: #142D4E;
+    --brand-red: #D62828;
+    --brand-gold: #D9A441;
+    --surface-bg: #F5F7FA;
+    --surface-card: #FFFFFF;
+    --text-main: #182536;
+    --text-muted: #68778A;
+  }
+
+  html {
+    font-family: 'Mukta', 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .font-editorial {
+    font-family: 'Noto Serif Devanagari', 'Mukta', 'Noto Sans Devanagari', serif;
+  }
+
+  .font-sans-np {
+    font-family: 'Mukta', 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .headline-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes breaking-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.breaking-marquee {
+  display: flex;
+  width: max-content;
+  animation: breaking-scroll 45s linear infinite;
+}
+
+.breaking-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breaking-marquee {
+    animation: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

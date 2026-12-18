@@ -1,0 +1,6 @@
+{
+  "name": "नेपाल समाचार — Nepal News",
+  "description": "देशभरिका समाचार, सत्यतथ्यका साथ — सातै प्रदेश, राष्ट्रिय, राजनीति, अर्थतन्त्र, समाज, खेलकुद र खोजमूलक समाचार पोर्टल।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
